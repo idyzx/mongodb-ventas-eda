@@ -1,0 +1,11 @@
+﻿_id,cliente_id,producto_id,cantidad,fecha,metodo_pago,nombre_cliente,provincia,edad,tipo_cliente,nombre_producto,categoria,precio,total_venta,mes
+1,1,1,1,2026-06-01,Tarjeta,Carlos Ramírez,San José,32,Frecuente,Laptop Lenovo,Tecnologia,450000,450000,2026-06
+2,2,2,2,2026-06-02,Efectivo,María Fernández,Alajuela,27,Nuevo,Mouse Logitech,Accesorios,15000,30000,2026-06
+3,3,4,1,2026-06-03,Sinpe,José Vargas,Cartago,41,Frecuente,Monitor Samsung,Tecnologia,120000,120000,2026-06
+4,1,5,1,2026-06-04,Tarjeta,Carlos Ramírez,San José,32,Frecuente,Silla Ergonomica,Oficina,95000,95000,2026-06
+5,4,3,2,2026-06-05,Sinpe,Ana Morales,Heredia,35,Corporativo,Teclado Mecanico,Accesorios,35000,70000,2026-06
+6,6,1,1,2026-06-06,Tarjeta,Sofía Jiménez,Guanacaste,30,Frecuente,Laptop Lenovo,Tecnologia,450000,450000,2026-06
+7,7,10,1,2026-06-07,Tarjeta,Andrés Castro,Puntarenas,38,Corporativo,Disco Ssd 1Tb,Tecnologia,65000,65000,2026-06
+8,8,9,3,2026-06-08,Efectivo,Laura Méndez,Limón,29,Nuevo,Usb 64Gb,Accesorios,9000,27000,2026-06
+9,10,4,1,2026-06-09,Sinpe,Valeria Solano,Heredia,33,Corporativo,Monitor Samsung,Tecnologia,120000,120000,2026-06
+10,11,2,4,2026-06-10,Tarjeta,Mario Chaves,San Jose,52,Frecuente,Mouse Logitech,Accesorios,15000,60000,2026-06
